@@ -4,7 +4,7 @@ spring:
   datasource:
     url: ${DB_URL:jdbc:mysql://${DB_HOST:localhost}:${DB_PORT:3306}/${DB_NAME:warehouse_db}?connectionTimeZone=UTC&allowPublicKeyRetrieval=true}
     username: ${DB_USER:root}
-    password: ${DB_PASSWORD:DangyeuTrang14@}
+    password: ${DB_PASSWORD:}
   jpa:
     open-in-view: false
     hibernate:
